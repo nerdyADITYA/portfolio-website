@@ -56,10 +56,10 @@ export const portfolioData = {
   ],
 
   skills: [
-    { category: "Languages", items: ["Python", "JavaScript", "Java", "SQL", "Dart"] },
+    { category: "Languages", items: ["Python", "JavaScript", "Java", "SQL", "Dart", "Kotlin"] },
     { category: "AI / ML", items: ["scikit-learn", "Pandas", "NumPy", "LangChain", "Ollama", "Hugging Face Sentence-Transformers", "RAG", "Prompt engineering", "LightGBM", "statsmodels", "SciPy", "Time-series forecasting"] },
     { category: "Backend", items: ["FastAPI", "Django", "Node.js", "Express", "REST APIs", "WebSockets (Socket.IO)", "JWT / RBAC", "Pydantic", "SQLAlchemy", "FastF1", "Open-Meteo API"] },
-    { category: "Frontend & Mobile", items: ["React", "Vite", "Material UI", "Tailwind CSS", "HTML", "CSS", "Three.js", "React Three Fiber", "Recharts", "TanStack Query", "Leaflet", "Anime.js", "Streamlit", "Flutter"] },
+    { category: "Frontend & Mobile", items: ["React", "Vite", "Material UI", "Tailwind CSS", "HTML", "CSS", "Three.js", "React Three Fiber", "Recharts", "TanStack Query", "Leaflet", "Anime.js", "Streamlit", "Flutter", "Riverpod"] },
     { category: "Databases", items: ["MySQL", "MariaDB", "MongoDB", "SQLite", "Firebase", "ChromaDB", "Qdrant", "Prisma ORM"] },
     { category: "Tools", items: ["Git", "Docker", "Jaspersoft Studio", "pytest", "Vitest", "ESLint"] }
   ],
@@ -126,6 +126,26 @@ export const portfolioData = {
       githubUrl: "https://github.com/nerdyADITYA/ApexIQ.git",
       liveUrl: "",
       images: range('ApexIQ', 6, 'png')
+    },
+    {
+      title: "Sonora",
+      subtitle: "Ambient Music Recognition for Android",
+      category: "Mobile · Audio",
+      description:
+        "An open-source Android app that identifies the song playing around you, on demand or quietly in the background, saves every find to a board of album covers and adds songs to a Spotify playlist in one tap.",
+      highlights: [
+        "Built a Flutter interface over a native Kotlin engine joined by method and event channels, so microphone capture, recognition and the background service keep running with the app closed",
+        "Identified songs from on-device audio fingerprints sent to ACRCloud; no audio is saved or uploaded, and capture buffers are zeroed after use",
+        "Filtered noisy matches with confidence bands, requiring a second agreeing check in ambient mode, and kept the API quota in check with silence detection, waiting for songs to end and a 200-request daily budget",
+        "Connected Spotify with PKCE sign-in and duplicate-free playlist adds; encrypted API keys and tokens with AES-256-GCM in Android Keystore; added a SQLite history, a Quick Settings tile and light and dark themes"
+      ],
+      technologies: ["Flutter", "Dart", "Kotlin", "ACRCloud", "Spotify Web API", "SQLite"],
+      githubUrl: "https://github.com/nerdyADITYA/Sonora.git",
+      liveUrl: "",
+      // Served from public/; the card shows a download button when this is set.
+      downloadUrl: "/Sonora.apk",
+      downloadLabel: "Download APK (18 MB)",
+      images: range('Sonora', 6)
     },
     {
       title: "Automated Security Personnel Post Allocation System",

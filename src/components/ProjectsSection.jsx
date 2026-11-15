@@ -150,13 +150,16 @@ function ProjectCard({ project, index }) {
         ))}
       </div>
 
-      {(project.githubUrl || project.liveUrl) && (
+      {(project.githubUrl || project.liveUrl || project.downloadUrl) && (
         <div className="flex flex-wrap gap-3 mt-auto pt-6">
           {project.githubUrl && (
             <a href={project.githubUrl} target="_blank" rel="noopener noreferrer" className="bk-btn white !py-2 !text-sm">Code ↗</a>
           )}
           {project.liveUrl && (
             <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="bk-btn !py-2 !text-sm">Live demo ↗</a>
+          )}
+          {project.downloadUrl && (
+            <a href={project.downloadUrl} download className="bk-btn !py-2 !text-sm">{project.downloadLabel || "Download"} ↓</a>
           )}
         </div>
       )}
