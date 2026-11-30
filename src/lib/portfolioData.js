@@ -71,7 +71,8 @@ export const portfolioData = {
     { name: "Back-End Development with .NET", issuer: "Microsoft (Coursera)", date: "Mar 2026", file: cert("dotnet.pdf"), image: cert("dotnet.jpg"), verifyUrl: "https://coursera.org/verify/TYI4O7GCA3PJ" },
     { name: "Introduction to ReactJS", issuer: "Scaler Topics", date: "Jul 2025", file: cert("reactjs.pdf"), image: cert("reactjs.jpg") },
     { name: "Exploratory Data Analysis for Machine Learning", issuer: "IBM (Coursera)", date: "Jun 2025", file: cert("eda-ml.pdf"), image: cert("eda-ml.jpg"), verifyUrl: "https://coursera.org/verify/VO6SMF74BX21" },
-    { name: "Introduction to HTML, CSS & JavaScript", issuer: "IBM (Coursera)", date: "Dec 2024", file: cert("html-css-js.pdf"), image: cert("html-css-js.jpg"), verifyUrl: "https://coursera.org/verify/QCIRM7A2VN4P" }
+    { name: "Introduction to HTML, CSS & JavaScript", issuer: "IBM (Coursera)", date: "Dec 2024", file: cert("html-css-js.pdf"), image: cert("html-css-js.jpg"), verifyUrl: "https://coursera.org/verify/QCIRM7A2VN4P" },
+    { name: "Operating Systems", issuer: "Birla Institue of Technology and Science ", date: "November 2026", file: cert("operating systems.PDF"), image: cert("operating systems.jpg"), verifyUrl: "https://coursera.org/verify/8IOOXEHILWSQ" }
   ],
 
   // githubUrl / liveUrl left empty where the resume only has an unlabeled link — buttons hide automatically.
