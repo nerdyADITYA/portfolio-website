@@ -66,13 +66,14 @@ export const portfolioData = {
 
   // file/image live in src/attached_assets/certificates; verifyUrl is the public Coursera verification link.
   certifications: [
+    { name: "Claude Code 101", issuer: "Anthropic", date: "December 2026", file: cert("claude code 101.pdf"), image: cert("claude code 101.jpg"), verifyUrl: "https://academy.claude.com/verify/240e74afc71dcbec00369492542b15c4"},
     { name: "Building Generative AI-Powered Applications with Python", issuer: "IBM (Coursera)", date: "Jul 2026", file: cert("genai.pdf"), image: cert("genai.jpg"), verifyUrl: "https://coursera.org/verify/NWF7U0B489TG" },
     { name: "Introduction to Software Engineering", issuer: "IBM (Coursera)", date: "Mar 2026", file: cert("software-engineering.pdf"), image: cert("software-engineering.jpg"), verifyUrl: "https://coursera.org/verify/1ZZGHMJ4O8WU" },
     { name: "Back-End Development with .NET", issuer: "Microsoft (Coursera)", date: "Mar 2026", file: cert("dotnet.pdf"), image: cert("dotnet.jpg"), verifyUrl: "https://coursera.org/verify/TYI4O7GCA3PJ" },
-    { name: "Introduction to ReactJS", issuer: "Scaler Topics", date: "Jul 2025", file: cert("reactjs.pdf"), image: cert("reactjs.jpg") },
     { name: "Exploratory Data Analysis for Machine Learning", issuer: "IBM (Coursera)", date: "Jun 2025", file: cert("eda-ml.pdf"), image: cert("eda-ml.jpg"), verifyUrl: "https://coursera.org/verify/VO6SMF74BX21" },
     { name: "Introduction to HTML, CSS & JavaScript", issuer: "IBM (Coursera)", date: "Dec 2024", file: cert("html-css-js.pdf"), image: cert("html-css-js.jpg"), verifyUrl: "https://coursera.org/verify/QCIRM7A2VN4P" },
-    { name: "Operating Systems", issuer: "Birla Institue of Technology and Science ", date: "November 2026", file: cert("operating systems.PDF"), image: cert("operating systems.jpg"), verifyUrl: "https://coursera.org/verify/8IOOXEHILWSQ" }
+    { name: "Operating Systems", issuer: "Birla Institue of Technology and Science ", date: "November 2026", file: cert("operating systems.PDF"), image: cert("operating systems.jpg"), verifyUrl: "https://coursera.org/verify/8IOOXEHILWSQ" },
+    { name: "Introduction to ReactJS", issuer: "Scaler Topics", date: "Jul 2025", file: cert("reactjs.pdf"), image: cert("reactjs.jpg") },
   ],
 
   // githubUrl / liveUrl left empty where the resume only has an unlabeled link — buttons hide automatically.
