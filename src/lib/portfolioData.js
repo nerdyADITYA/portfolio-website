@@ -78,6 +78,24 @@ export const portfolioData = {
 
   // githubUrl / liveUrl left empty where the resume only has an unlabeled link — buttons hide automatically.
   projects: [
+    // Aditya: Invoice AI project entry moved to the top of the list so the newest project shows first, content taken from the project's README; screenshots are src/attached_assets/InvoiceAI1-5.png.
+    {
+      title: "Invoice AI",
+      subtitle: "AI-Assisted GST Invoice Processing for Indian SMEs",
+      category: "Applied AI · Document Processing",
+      description:
+        "A stateless in-browser sandbox that reads GST invoices (digital PDFs, scans or phone photos), extracts every header field and line item, checks the numbers against Indian GST rules, and lets you review and correct them side by side with the original before exporting to Excel.",
+      highlights: [
+        "Built a deterministic fast-path that reads digital PDFs from word positions in under a second, falling back to OCR and a local Ollama language model only for scans, photos and unusual layouts",
+        "Located every extracted value on the page and scored per-field confidence; a validation engine checks GSTIN check digits, CGST/SGST vs IGST, line and total arithmetic and amount-in-words, and flags duplicates",
+        "Built a side-by-side review screen where clicking a field highlights its source on the document, with an activity trail and an Excel export of Invoices and Line items sheets with real numbers and dates",
+        "Privacy-first design: files are malware-scanned with ClamAV and processed in memory only, with no accounts, database or file storage; backend tests run without Docker or Ollama and an eval harness scores accuracy field by field"
+      ],
+      technologies: ["React", "Node.js", "Express", "Python", "FastAPI", "Ollama", "Tesseract OCR", "ClamAV", "Docker"],
+      githubUrl: "https://github.com/nerdyADITYA/Invoice_AI.git",
+      liveUrl: "",
+      images: range('InvoiceAI', 5, 'png')
+    },
     {
       title: "HRMS-AI",
       subtitle: "Local RAG Chatbot for HR & Compliance",
