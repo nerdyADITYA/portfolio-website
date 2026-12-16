@@ -26,7 +26,7 @@ export default function HeroSection() {
           <p className="text-xl my-6 max-w-xl">{d.tagline} From biometric terminals to local LLMs.</p>
           <div className="flex flex-wrap gap-3">
             <button className="bk-btn" onClick={() => go("projects")}>See my work →</button>
-            <a className="bk-btn white" href="/Aditya Resume.pdf" download="Aditya Resume.pdf">Résumé ↓</a>
+            <a className="bk-btn white" href="/Aditya Kadia Resume.pdf" download="Aditya Kadia Resume.pdf">Résumé ↓</a>
             <a className="bk-btn white" href={d.socialLinks[0].url} target="_blank" rel="noopener noreferrer">GitHub</a>
           </div>
         </motion.div>
