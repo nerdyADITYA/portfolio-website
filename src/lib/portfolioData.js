@@ -127,7 +127,8 @@ export const portfolioData = {
       ],
       technologies: ["Python", "FastAPI", "LightGBM", "statsmodels", "React", "Three.js"],
       githubUrl: "https://github.com/nerdyADITYA/Aeolus.git",
-      liveUrl: "",
+      // Aditya: added the deployed Vercel link so the existing "Live demo" button shows for Aeolus.
+      liveUrl: "https://aeolus-teal.vercel.app/",
       images: range('Aeolus', 9, 'png')
     },
     {
